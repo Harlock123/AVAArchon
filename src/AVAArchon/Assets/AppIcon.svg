@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAArchon's icon: a chequered battle board split between Dawn (gold, the sun) and Dusk (indigo, the crescent
+       moon), with a sword raised where the two meet. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+    <pattern id="checks" width="48" height="48" patternUnits="userSpaceOnUse" x="8" y="8">
+      <rect width="24" height="24" fill="#ffffff" fill-opacity="0.13"/>
+      <rect x="24" y="24" width="24" height="24" fill="#ffffff" fill-opacity="0.13"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path d="M0 0 H256 L0 256 Z" fill="#e0a030"/>
+    <path d="M256 0 V256 H0 Z" fill="#26246a"/>
+    <rect width="256" height="256" fill="url(#checks)"/>
+    <!-- Dawn's sun -->
+    <circle cx="74" cy="74" r="30" fill="#fff2b0"/>
+    <g stroke="#fff2b0" stroke-width="8" stroke-linecap="round">
+      <path d="M74 28 V36 M74 112 V120 M28 74 H36 M112 74 H120 M42 42 L48 48 M100 100 L106 106 M106 42 L100 48 M48 100 L42 106"/>
+    </g>
+    <!-- Dusk's crescent -->
+    <path d="M196 148 A36 36 0 1 0 196 220 A28 28 0 1 1 196 148 Z" fill="#c8c8ff"/>
+  </g>
+  <!-- the sword across the divide -->
+  <g transform="rotate(45 128 128)">
+    <path d="M120 30 L128 18 L136 30 V150 H120 Z" fill="#f4f4f8" stroke="#1a1830" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="96" y="148" width="64" height="14" rx="5" fill="#b07a20" stroke="#1a1830" stroke-width="5"/>
+    <rect x="121" y="160" width="14" height="40" rx="4" fill="#6a3e18" stroke="#1a1830" stroke-width="5"/>
+    <circle cx="128" cy="206" r="10" fill="#b07a20" stroke="#1a1830" stroke-width="5"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#f0d890" stroke-opacity="0.55" stroke-width="5"/>
+</svg>
